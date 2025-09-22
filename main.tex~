@@ -1,0 +1,7 @@
+\input{myarticlepreamble}
+\input{yliow}
+\renewcommand\TITLA{Packing problem}
+
+\begin{document}
+\topmatter
+\end{document}
